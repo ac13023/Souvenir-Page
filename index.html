@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Souvenir | A personal archive</title>
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+<header><a class="logo" href="#home">souvenir<span>.</span></a><nav><a href="#collection">The Archive</a><a class="primary" href="#add">+ New Memory</a></nav></header>
+<section class="intro" id="home"><div class="eyebrow">THE ART OF REMEMBERING / VOL. 01</div><h1>Life, in little<br><em>pieces.</em></h1><p>Places I've been. Things I've kept.<br>Moments I don't want to forget.</p><div class="edition"><span>A PERSONAL COLLECTION</span><span>EST. 2026</span></div></section>
+<main id="collection"><div class="section-heading"><div><p class="eyebrow">01 / THE COLLECTION</p><h2>The Archive</h2><span id="count"></span></div><button id="layout" type="button" aria-pressed="true">Journal view</button></div>
+<div class="toolbar"><label>Search<input id="search" type="search" placeholder="Find a memory..."></label><label>Memory date<input id="filter-date" type="date"></label><label>Sort by<select id="sort"><option value="new">Newest first</option><option value="old">Oldest first</option></select></label><button id="clear" type="button">Clear</button></div>
+<div id="memory-list" class="grid"></div><p id="empty" role="status"></p></main>
+<section id="add" class="add-memory"><div class="form-intro"><p class="eyebrow">02 / THE LITTLE THINGS</p><h2 id="form-heading">Add a New Memory</h2><p>Give a little moment a permanent place in your archive.</p></div><form id="memory-form"><div class="upload"><img id="preview" alt="Selected memory photo" hidden><label for="photo">Choose a photograph</label><input id="photo" type="file" accept="image/*" required></div><label for="title">Memory title</label><input id="title" placeholder="A day to remember..." required><div class="fields"><div><label for="date">Date</label><input id="date" type="date" required></div><div><label for="location">Location</label><input id="location" placeholder="Somewhere special"></div></div><label for="story">Your story</label><textarea id="story" placeholder="What do you want to remember?" required></textarea><div class="actions"><button class="primary" id="save" type="submit">Add to My Collection +</button><button id="cancel" type="button" hidden>Cancel edit</button></div><p id="status" role="status"></p></form></section>
+<footer><a class="logo" href="#home">souvenir.</a><span>Collect moments, not things.</span><span>© 2026</span></footer><script src="script.js?v=3"></script></body></html>
